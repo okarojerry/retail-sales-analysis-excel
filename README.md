@@ -37,7 +37,7 @@ Data sourcing and preparation → exploratory analysis → KPI development → s
 | Other non-food retail volume growth (YoY) | +4.6% |
 | Online retail share | 29.3% |
 
-Figures retained from the project analysis; independent source verification and workbook upload pending.
+Figures retained from the project analysis; independent source verification remains outstanding.
 
 ## Business recommendations
 
@@ -51,7 +51,11 @@ Figures retained from the project analysis; independent source verification and 
 
 ## Project deliverables
 
-Excel analytics workbook, executive dashboard, sector intelligence dashboard, forecasting dashboard, data dictionary, methodology documentation and recommendations. File uploads pending.
+- [Excel analytics workbook (V3)](Jerry_Okaro_Retail_Analytics_V3.xlsx) — executive, sector intelligence and forecasting dashboards, analysis and recommendations.
+- [Data dictionary](Jerry_Okaro_Retail_Data_Dictionary.xlsx) — field definitions, units and calculations.
+- [Retail sales indices methodology](Retail_Sales_Indices_Explanation.docx) — definitions, worked examples and interpretation.
+
+Download the Excel workbook and open it in desktop Excel for interactive features.
 
 ## Data source
 
